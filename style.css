@@ -966,3 +966,19 @@ html.is-leaving main {
         text-align: left;
     }
 }
+
+.garment-views {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.garment-views .flowchart-page:only-child {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+    .garment-views {
+        grid-template-columns: 1fr;
+    }
+}
