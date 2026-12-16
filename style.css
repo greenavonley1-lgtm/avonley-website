@@ -982,3 +982,31 @@ html.is-leaving main {
         grid-template-columns: 1fr;
     }
 }
+
+/* ---------- Technique lists (Apparel Construction 2) ---------- */
+
+.techniques-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 2.5rem 3rem;
+}
+
+.technique-group h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(212, 201, 188, 0.6);
+}
+
+.technique-group .spec-list {
+    margin-bottom: 0;
+}
+
+.technique-group .spec-list li {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 0.45rem;
+}
